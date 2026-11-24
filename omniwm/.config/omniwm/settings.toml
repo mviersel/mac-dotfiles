@@ -48,7 +48,7 @@ size = 10.0
 bottom = 6.0
 left = 6.0
 right = 6.0
-top = 34.0
+top = 4.0
 
 [general]
 animationSpeed = 1.25
@@ -66,7 +66,7 @@ workspaceAutoBackAndForth = false
 adoptNativeMoveAcrossDisplays = false
 adoptNativeResize = false
 dwindleGroupDragAcrossDisplays = "group"
-fingerCount = 3
+fingerCount = 4
 invertDirection = true
 mouseMoveModifierKey = "off"
 mouseResizeModifierKey = "option"
@@ -74,7 +74,7 @@ mouseWheelSensitivity = 1.0
 overviewGestureEnabled = false
 overviewGestureFingerCount = 4
 resizePreviewStyle = "live"
-scrollEnabled = false
+scrollEnabled = true
 scrollModifierKey = "optionShift"
 scrollSensitivity = 5.0
 trackpadScrollStyle = "snap"
@@ -83,10 +83,10 @@ windowMoveEnabled = false
 windowMoveFingerCount = 4
 windowResizeEnabled = false
 windowResizeFingerCount = 3
-workspaceSwipeAxis = "vertical"
+workspaceSwipeAxis = "horizontal"
 workspaceSwipeEdgeBehavior = "cycle"
 workspaceSwipeEnabled = false
-workspaceSwipeFingerCount = 3
+workspaceSwipeFingerCount = 4
 
 [hiddenBar]
 enabled = true
@@ -1242,7 +1242,7 @@ id = "toggleSystemStats"
 [[workspaces]]
 displayName = "1 · Work"
 id = "AD36F001-C57E-41A5-AC1D-DF5249D007F0"
-layoutType = "niri"
+layoutType = "default"
 name = "1"
 
 [workspaces.monitorAssignment]
@@ -1251,7 +1251,7 @@ type = "main"
 [[workspaces]]
 displayName = "2 · Browser"
 id = "454CECD4-5E9D-4ED1-95D7-979D48817F5F"
-layoutType = "dwindle"
+layoutType = "default"
 name = "2"
 
 [workspaces.monitorAssignment]
@@ -1260,7 +1260,7 @@ type = "main"
 [[workspaces]]
 displayName = "3 · Communication"
 id = "BEB842B5-E894-4791-9FD1-397C3CDD3538"
-layoutType = "dwindle"
+layoutType = "default"
 name = "3"
 
 [workspaces.monitorAssignment]
@@ -1269,7 +1269,7 @@ type = "main"
 [[workspaces]]
 displayName = "4 · Notes"
 id = "248AA883-2261-4D45-943C-79C0E46A232B"
-layoutType = "dwindle"
+layoutType = "default"
 name = "4"
 
 [workspaces.monitorAssignment]
@@ -1305,7 +1305,7 @@ type = "main"
 [[workspaces]]
 displayName = "8 · Background"
 id = "0E18F6B0-345A-4078-8B21-33641F07A861"
-layoutType = "niri"
+layoutType = "default"
 name = "8"
 
 [workspaces.monitorAssignment]
@@ -1314,7 +1314,7 @@ type = "secondary"
 [[workspaces]]
 displayName = "9 · Flex"
 id = "8D4D711C-2B2F-4FEC-86BF-FA952037738A"
-layoutType = "niri"
+layoutType = "default"
 name = "9"
 
 [workspaces.monitorAssignment]
@@ -1323,7 +1323,7 @@ type = "secondary"
 [[workspaces]]
 displayName = "0 · Music"
 id = "DA2BF2AC-E977-4DD0-AA50-871AD6AFC43A"
-layoutType = "niri"
+layoutType = "default"
 name = "10"
 
 [workspaces.monitorAssignment]
