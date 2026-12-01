@@ -125,6 +125,10 @@ displayUUID = "E0CAB386-ABBE-44C0-961E-3F518632110A"
 name = "HP 527pq"
 
 [[monitors.ranking]]
+displayUUID = "E6797971-6E42-47CA-A812-089735B13D95"
+name = "HP 534pm"
+
+[[monitors.ranking]]
 displayUUID = "37D8832A-2D66-02CA-B9F7-8F30A301B230"
 name = "Built-in Retina Display"
 
