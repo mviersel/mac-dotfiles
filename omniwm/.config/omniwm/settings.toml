@@ -378,6 +378,7 @@ layout = "tile"
 minWidth = 800.0
 
 [[appRules]]
+assignToWorkspace = "4"
 bundleId = "md.obsidian"
 id = "442899AF-1F92-4730-8E98-A08B563F56B5"
 layout = "tile"
