@@ -100,11 +100,18 @@ alias nvik="NVIM_APPNAME='nvik' nvim"
 
 
 # Initialize and attach tmux
-if [[ -o interactive && -z "${TMUX:-}" && -t 0 ]]; then
-    if command -v tmux &>/dev/null; then
-        tmux-init home
-        tmux attach-session -t "=home"
-    fi
+# if [[ -o interactive && -z "${TMUX:-}" && -t 0 ]]; then
+#     if command -v tmux &>/dev/null; then
+#         tmux-init home
+#         tmux attach-session -t "=home"
+#     fi
+# fi
+
+# Automatically start or attach to Herdr
+if [[ -o interactive && -t 0 && -t 1 ]] &&
+   [[ -z "$HERDR_ENV" && -z "$TMUX" && -z "$NO_HERDR" ]] &&
+   command -v herdr >/dev/null 2>&1; then
+    herdr
 fi
 
 fastfetch
